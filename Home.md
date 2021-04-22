@@ -5,5 +5,5 @@
 1. domo
 2. samedesu
 
-[next](subpage) <br>
+[next](subpage)  
 [external link](https://github.com)
